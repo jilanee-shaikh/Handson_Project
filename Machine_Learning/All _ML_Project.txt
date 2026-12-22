@@ -1,0 +1,63 @@
+#
+
+Project_1 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+
+Project_2 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_3 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+
+Project_4 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_5 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_6 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_7 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_8 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_9 -
+Dataset:
+Github:
+Kaggle
+Colab:
+
+Project_10 -
+Dataset:
+Github:
+Kaggle
+Colab:
